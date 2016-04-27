@@ -7,4 +7,9 @@
 
 **Backend:**
 * multiple DbContexts
-* UserManager has its own DbContext instance
+* UserManager has its own NBudgetContext instance - solved by using the instance from the OWIN context
+* AnotherUserAuthorizeAttribute
+* Invitations: database joins vs. redundant invitee/inviter relationships
+
+**Tools:**
+* GitHub

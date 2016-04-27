@@ -4,6 +4,8 @@
 * inter-component communication
 * CORS
 * using singleton objects (e. g. auth)
+* routing with parameters
+* wrapping HTTP requests to include token
 
 **Backend:**
 * multiple DbContexts
